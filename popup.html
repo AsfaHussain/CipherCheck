@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🛡️</div>
+            <h1>PromptGuard</h1>
+            <div class="subtitle">AI Security Scanner</div>
+        </div>
+
+        <div class="scan-section">
+            <div id="status" class="status status-scanning">
+                <div class="spinner"></div>
+                Scanning current page...
+            </div>
+            
+            <div id="results" class="results" style="display: none;">
+                <div class="result-header">
+                    <span id="resultIcon">✅</span>
+                    <span id="resultTitle">Scan Complete</span>
+                </div>
+                <div id="resultDetails" class="result-details"></div>
+                <div id="foundIssues" class="issues-list"></div>
+            </div>
+
+            <button id="rescanBtn" class="btn btn-primary">Rescan Page</button>
+            <button id="demoBtn" class="btn btn-secondary">View Demo Pages</button>
+        </div>
+
+        <div class="footer">
+            <div class="risk-levels">
+                <div class="risk-item">
+                    <span class="risk-dot safe"></span>
+                    <span>Safe</span>
+                </div>
+                <div class="risk-item">
+                    <span class="risk-dot warning"></span>
+                    <span>Suspicious</span>
+                </div>
+                <div class="risk-item">
+                    <span class="risk-dot danger"></span>
+                    <span>Dangerous</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
